@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+<title>iconborderexample</title>
+<desc>Checkbox by Martin Sturk from Noun Project, icon number 4953048.</desc>
+<rect width="512" height="512" rx="92.16" fill="#0288a8"/>
+<svg x="76.01" y="76.01" width="298.54" height="298.54" viewBox="0 0 100 100" xmlns:xlink="http://www.w3.org/1999/xlink"><defs><mask id="main-look-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="100" height="100"><rect x="0" y="0" width="100" height="100" style="fill:#000;stroke:none"/><svg xmlns="http://www.w3.org/2000/svg" fill="#ffffff" color="#ffffff" stroke="#ffffff" stroke-width="0.918" stroke-linejoin="round" stroke-linecap="round" x="0" y="0" width="100" height="100" viewBox="4.416 4.416 39.168 39.168"><path d="M38,5H10a5,5,0,0,0-5,5V38a5,5,0,0,0,5,5H38a5,5,0,0,0,5-5V10A5,5,0,0,0,38,5Zm3,33a3,3,0,0,1-3,3H10a3,3,0,0,1-3-3V10a3,3,0,0,1,3-3H38a3,3,0,0,1,3,3Z"/></svg></mask></defs><rect x="0" y="0" width="100" height="100" style="fill:white;stroke:none" mask="url(#main-look-mask)"/></svg>
+<circle cx="394.24" cy="394.24" r="122.88" fill="#0288a8"/>
+<circle cx="394.24" cy="394.24" r="110.08" fill="white"/>
+<path fill="#0288a8" transform="translate(336.876 450.601) scale(0.08062 -0.08000)" d="M137 0V1409H1245V1181H432V827H1184V599H432V228H1286V0Z"/>
+</svg>
